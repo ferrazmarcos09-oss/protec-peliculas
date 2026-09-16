@@ -10,7 +10,7 @@ import fumeHero from "@/assets/peliculas/fume.jpg";
 export const Route = createFileRoute("/pelicula-fume")({
   head: () => ({
     meta: [
-      { title: "Película Fumê — Linha de Alta Performance | Protec Películas" },
+      { title: "Película Fumê Nano Cerâmica — Linha de Alta Performance | Protec Películas" },
       { name: "description", content: "Película fumê premium com nano partículas de ceramic e nano carbono: reduz até 95% da radiação infravermelha e tem garantia de 10 anos." },
       { property: "og:title", content: "Película Fumê — Linha de Alta Performance" },
       { property: "og:description", content: "Nanocerâmica, nanocarbono e poliéster premium. Garantia de 10 anos." },
@@ -22,7 +22,7 @@ export const Route = createFileRoute("/pelicula-fume")({
       <FilmPage
         name="Película Fumê"
         heroImages={[fumeHero, img2Fora, img1Fora, img2Dentro]}
-        intro="Linha de Alta Performance. A escolha definitiva em conforto térmico, proteção UV e nitidez interna para residências e empresas."
+        intro="Linha de Alta Performance com tecnologia nano cerâmica. A escolha definitiva em conforto térmico, proteção UV e nitidez interna para residências e empresas."
         whatTitle="Linha de Alta Performance"
         what="Camadas com nano partículas de ceramic e/ou nano carbono, além de poliéster premium que proporciona excelente visibilidade de dentro para fora."
         warrantyBadge="Garantia exclusiva de 10 anos"
